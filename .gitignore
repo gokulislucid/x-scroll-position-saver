@@ -1,0 +1,15 @@
+# build artifacts
+dist/
+*.zip
+*.xpi
+*.crx
+*.pem
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editors
+.vscode/
+.idea/

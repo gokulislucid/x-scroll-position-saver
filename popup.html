@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>X Scroll Position Saver</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <div class="brand-text">
+          <h1>Scroll Saver</h1>
+          <p class="sub">for X / Twitter</p>
+        </div>
+      </div>
+      <label class="switch" title="Enable or disable the extension">
+        <input type="checkbox" id="enabled" checked />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div class="toolbar">
+      <input
+        type="search"
+        id="filter"
+        placeholder="Filter accounts…"
+        autocomplete="off"
+        spellcheck="false"
+      />
+    </div>
+
+    <div class="stats">
+      <span id="count">0 accounts saved</span>
+      <button id="clear" class="link" type="button">Clear all</button>
+    </div>
+
+    <ul id="list" class="list" aria-label="Saved scroll positions"></ul>
+
+    <div id="empty" class="empty" hidden>
+      <p class="empty-title">Nothing saved yet</p>
+      <p class="muted">
+        Open an X profile, scroll a little, and your position will show up here.
+      </p>
+    </div>
+
+    <footer>
+      <label class="opt">
+        <input type="checkbox" id="toast" />
+        <span>Show the “resumed” toast on X</span>
+      </label>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
